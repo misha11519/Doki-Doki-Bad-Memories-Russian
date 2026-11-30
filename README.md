@@ -1,11 +1,20 @@
 # Doki Doki: Bad Memories — Русификатор
 
 [![Release](https://img.shields.io/badge/Скачать-Релиз-ff69b4.svg)](../../releases/latest)
-[![Game](https://img.shields.io/badge/Мод-Bad%20Memories-blue.svg)](#)
+[![Game](https://img.shields.io/badge/Мод-Bad%20Memories-blue.svg)](https://www.nexusmods.com/dokidokiliteratureclub/mods/28)
 [![Engine](https://img.shields.io/badge/Ren'Py-6.99-orange.svg)](#)
 [![License](https://img.shields.io/badge/Лицензия-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
 
-Неофициальный фанатский русификатор для мода **Doki Doki: Bad Memories** (для *Doki Doki Literature Club!*).
+Неофициальный фанатский русификатор для мода **Doki Doki: Bad Memories** (автор оригинала — **Ayzzmt**) для *Doki Doki Literature Club!*.
+
+---
+
+## Где скачать оригинальную игру и мод
+
+Русификатор содержит только файлы перевода и устанавливается поверх оригинального мода:
+
+* **Оригинальная игра *Doki Doki Literature Club!*:** [Steam](https://store.steampowered.com/app/698780/Doki_Doki_Literature_Club/) или [официальный сайт ddlc.moe](https://ddlc.moe)
+* **Оригинальный мод *Bad Memories* (от Ayzzmt):** [Nexus Mods](https://www.nexusmods.com/dokidokiliteratureclub/mods/28) или [официальный Google Диск автора](https://drive.google.com/drive/folders/15rRp7PtaSDlzfqV37fqLG1vmePav6nrS)
 
 ---
 
@@ -20,8 +29,6 @@
 ---
 
 ## Установка
-
-> **Требования:** установленная оригинальная *Doki Doki Literature Club!* с установленным модом *Bad Memories*.
 
 ### Автоматическая установка (рекомендуется)
 
