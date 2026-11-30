@@ -1,66 +1,15 @@
 # Doki Doki: Bad Memories — Русификатор
 
-[![Release](https://img.shields.io/badge/Скачать-Релиз-ff69b4.svg)](../../releases/latest)
-[![Game](https://img.shields.io/badge/Мод-Bad%20Memories-blue.svg)](https://www.nexusmods.com/dokidokiliteratureclub/mods/28)
-[![Engine](https://img.shields.io/badge/Ren'Py-6.99-orange.svg)](#)
-[![License](https://img.shields.io/badge/Лицензия-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
-
-Неофициальный фанатский русификатор для мода **Doki Doki: Bad Memories** (автор оригинала — **Ayzzmt**) для *Doki Doki Literature Club!*.
-
----
-
-## Где скачать оригинальную игру и мод
-
-Русификатор содержит только файлы перевода и устанавливается поверх оригинального мода:
-
-* **Оригинальная игра *Doki Doki Literature Club!*:** [Steam](https://store.steampowered.com/app/698780/Doki_Doki_Literature_Club/) или [официальный сайт ddlc.moe](https://ddlc.moe)
-* **Оригинальный мод *Bad Memories* (от Ayzzmt):** [Nexus Mods](https://www.nexusmods.com/dokidokiliteratureclub/mods/28) или [официальный Google Диск автора](https://drive.google.com/drive/folders/15rRp7PtaSDlzfqV37fqLG1vmePav6nrS)
-
----
-
-## Особенности локализации
-
-* **Полный перевод сюжета и интерфейса:** переведены все сюжетные ветки, диалоги, выборы, стихотворения, меню, экраны сохранений и системные окна подтверждения.
-* **Выбор языка в настройках:** русский язык встроен напрямую в меню настроек рядом с турецким и английским и включается автоматически после установки.
-* **Корректные склонения и рода:** выверены женские и мужские формы от 1-го, 2-го и 3-го лица для всех персонажей клуба и второстепенных героев.
-* **Русские шрифты и даты:** подключены кириллические шрифты для интерфейса и рукописного текста, настроен ввод имени кириллицей, а даты слотов сохранения отображаются на русском в 24-часовом формате.
-* **Совместимость сохранений:** русификатор не ломает существующие сохранения и переводы пасхалок.
-
----
+Неофициальный перевод на русский язык для мода **Bad Memories** (автор мода — [Ayzzmt](https://www.nexusmods.com/dokidokiliteratureclub/mods/28)) на *Doki Doki Literature Club!*.
 
 ## Установка
 
-### Автоматическая установка (рекомендуется)
+1. Установите оригинальную *Doki Doki Literature Club!* ([Steam](https://store.steampowered.com/app/698780/Doki_Doki_Literature_Club/) / [ddlc.moe](https://ddlc.moe)) и сам мод *Bad Memories* ([Nexus Mods](https://www.nexusmods.com/dokidokiliteratureclub/mods/28) / [Google Диск](https://drive.google.com/drive/folders/15rRp7PtaSDlzfqV37fqLG1vmePav6nrS)).
+2. Скачайте `BM_Russian_Localization_Installer.zip` из раздела [Releases](../../releases/latest) и распакуйте архив.
+3. Закройте игру и запустите `INSTALL_BM_RUSSIAN.bat` (если папку не найдёт автоматически — укажите путь к папке с `DDLC.exe`).
 
-1. Перейдите в раздел **[Releases](../../releases/latest)** и скачайте архив `BM_Russian_Localization_Installer.zip`.
-2. **Полностью распакуйте** архив в любую папку (или прямо в папку с игрой).
-3. Убедитесь, что игра закрыта.
-4. Запустите `INSTALL_BM_RUSSIAN.bat`. Если установщик не найдёт игру автоматически, укажите путь к папке с `DDLC.exe` и подпапкой `game`.
-5. Запустите `DDLC.exe` — русский язык активируется автоматически.
+## Лицензия
 
-### Ручная установка
+Оригинальный мод *Bad Memories* создан **Ayzzmt** и распространяется по лицензии [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Перевод распространяется на тех же условиях.
 
-1. Скопируйте `bad_memories_ru_cache.json` в корневую папку игры (рядом с `DDLC.exe`).
-2. Скопируйте `00_ru_fonts.rpy` и `zz_bm_json_language.rpy` в папку `game/`.
-3. При наличии старых скомпилированных файлов `game/zz_bm_json_language.rpyc` и `game/00_ru_fonts.rpyc` удалите их.
-4. Запустите игру и при необходимости выберите **Русский** в разделе **Настройки → Язык**.
-
----
-
-## Состав патча
-
-| Файл | Назначение |
-| :--- | :--- |
-| `bad_memories_ru_cache.json` | Словарь перевода диалогов, выборов и строк интерфейса |
-| `zz_bm_json_language.rpy` | Модуль подключения русского языка, меню настроек и локализации дат/системных окон |
-| `00_ru_fonts.rpy` | Подключение кириллических шрифтов |
-| `INSTALL_BM_RUSSIAN.bat` | Автоматический установщик для Windows |
-
----
-
-## Дисклеймер и лицензия
-
-Это **неофициальный фанатский перевод** фанатского мода *Doki Doki: Bad Memories* (автор оригинального мода — **Ayzzmt**). Данный проект не связан с Team Salvato и не является официальным переводом от автора мода.
-
-* *Doki Doki Literature Club!* и его персонажи являются собственностью **Team Salvato**. Мод предназначен для прохождения только после завершения оригинальной игры. Подробнее: [Team Salvato IP Guidelines](https://teamsalvato.com/ip-guidelines).
-* Оригинальный контент мода *Bad Memories* (автор — Ayzzmt) и данный перевод распространяются по лицензии **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)** (внесённые изменения: добавлена локализация интерфейса, системных сообщений и диалогов на русский язык).
+*Doki Doki Literature Club!* принадлежит Team Salvato ([IP Guidelines](https://teamsalvato.com/ip-guidelines)). Перевод фанатский и не связан с Team Salvato или автором мода.
