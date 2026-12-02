@@ -1,0 +1,8 @@
+# Локальный скрипт публикации и временные файлы
+publish_to_github.py
+*.zip
+*.rpyc
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
